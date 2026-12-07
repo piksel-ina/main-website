@@ -10,7 +10,7 @@ featured: true
 
 import Figure from '@site/src/components/Docs/Figure';
 
-Kebakaran di kawasan Bromo meninggalkan jejak yang dapat dibaca dari angkasa. Dengan memanfaatkan data penginderaan jauh, perubahan kawasan dapat diamati tidak hanya dari kondisi sebelum dan sesudah kejadian, tetapi juga dari pola kemunculan aktivitas panas sepanjang waktu. Melalui Piksel, citra Sentinel-2 dan data hotspot dari data VIIRS (Visible Infrared Imaging Radiometer Suite) dipadukan untuk memberikan gambaran mengenai lokasi, waktu, dan perubahan kawasan yang berkaitan dengan kejadian kebakaran.
+Kebakaran di kawasan Bromo meninggalkan jejak yang dapat dibaca dari angkasa. Dengan memanfaatkan data penginderaan jauh, perubahan kawasan dapat diamati tidak hanya dari kondisi sebelum dan sesudah kejadian, tetapi juga dari pola kemunculan aktivitas panas sepanjang waktu. Melalui Piksel, citra Sentinel-2 dan data hotspot dari VIIRS (Visible Infrared Imaging Radiometer Suite) dipadukan untuk memberikan gambaran mengenai lokasi, waktu, dan perubahan kawasan yang berkaitan dengan kejadian kebakaran.
 
 <!-- truncate -->
 

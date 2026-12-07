@@ -4,7 +4,7 @@ title: "Reading the Barito River's Retreat in the Dry Season"
 authors: [tim_piksel]
 tags: [bencana, kekeringan]
 image: /img/preview/20260827-barito.webp
-description: Drought has been affecting parts of Indonesia. The Barito River has seen a significant drop in water levels. Piksel was used to detect and track those changes.
+description: Drought has been affecting parts of Indonesia. The Barito River has seen a drop in water levels. Piksel was used to detect and track those changes.
 featured: true
 ---
 
@@ -15,8 +15,8 @@ The Barito River near the Kalahien Bridge, South Barito Regency, Central Kaliman
 <!-- truncate -->
 
 <Figure
-  alt="Illustration of dry river"
-  caption="Illustration of dry river (Dirk Pothen / Pexels)"
+  alt="Illustration of a dry river"
+  caption="Illustration of a dry river (Dirk Pothen / Pexels)"
   captionAlign="center"
   src="/img/preview/20260827-barito.webp"
 />

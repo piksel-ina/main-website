@@ -4,7 +4,7 @@ title: "Membaca Surutnya Sungai Barito di Musim Kemarau"
 authors: [tim_piksel]
 tags: [bencana, kekeringan]
 image: /img/preview/20260827-barito.webp
-description: Kekeringan telah melanda di beberapa wilayah di Indonesia. Sungai Barito mengalami penurunan muka air sungai. Platform Piksel digunakan untuk mendeteksi perubahan sungai tersebut.
+description: Kekeringan telah melanda beberapa wilayah di Indonesia. Sungai Barito mengalami penurunan muka air sungai. Platform Piksel digunakan untuk mendeteksi perubahan sungai tersebut.
 featured: true
 ---
 
@@ -25,7 +25,7 @@ Perubahan tersebut dapat diamati melalui citra satelit Sentinel-2 yang direkam p
 
 <Figure
   alt="Perubahan sungai"
-  caption="Perubahan sungai Barito di musim kemarau"
+  caption="Perubahan Sungai Barito di musim kemarau"
   captionAlign="center"
   src="/img/preview/20260827-multitemp.webp"
 />
