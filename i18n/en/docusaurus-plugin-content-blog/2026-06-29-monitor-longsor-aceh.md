@@ -3,8 +3,8 @@ slug: monitor-longsor-aceh
 title: Piksel Helps Monitor the Landslide in Central Aceh
 authors: [tim_piksel]
 tags: [bencana, longsor]
-image: /img/preview/20260629-0-longsor.webp
-description: "The landslide in Central Aceh has affected people's lives. Piksel was able to monitor how the disaster developed. [Photo: Antara/Abiyyu]"
+image: /img/preview/20260629-2-citra.webp
+description: "The landslide in Central Aceh has affected people's lives. Piksel was able to monitor how the disaster developed."
 featured: true
 ---
 

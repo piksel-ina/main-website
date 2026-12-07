@@ -3,8 +3,8 @@ slug: monitor-longsor-aceh
 title: Piksel Membantu Monitoring Longsoran di Aceh Tengah
 authors: [tim_piksel]
 tags: [bencana, longsor]
-image: /img/preview/20260629-0-longsor.webp
-description: "Tanah longsor yang terjadi di Aceh Tengah telah berdampak pada kehidupan masyarakat. Piksel berhasil memonitor perkembangan bencana tersebut. [Foto: Antara/Abiyyu]"
+image: /img/preview/20260629-2-citra.webp
+description: "Tanah longsor yang terjadi di Aceh Tengah telah berdampak pada kehidupan masyarakat. Piksel berhasil memonitor perkembangan bencana tersebut."
 featured: true
 ---
 
