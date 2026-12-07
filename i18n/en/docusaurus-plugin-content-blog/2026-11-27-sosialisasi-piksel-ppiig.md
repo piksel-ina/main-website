@@ -2,7 +2,7 @@
 slug: sosialisasi-piksel-perguruan-tinggi
 title: "Expanding Collaboration with Universities, BIG Introduces the Piksel Platform"
 authors: [tim_piksel]
-tags: [piksel, outreach, academia]
+tags: [piksel, sosialisasi, akademik]
 image: /img/preview/20261127-sosialisasi-piksel-ppiig.webp
 description: BIG held an online Piksel Application outreach session for 42 university representatives from the Geospatial Information Infrastructure Development Centers (PPIIG) to expand collaboration with the academic community.
 featured: true

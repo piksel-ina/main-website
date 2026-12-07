@@ -2,7 +2,7 @@
 slug: geomimo-piksel
 title: "BIG dan BRIN Bahas Peluang Kolaborasi Piksel dan GEOMIMO"
 authors: [tim_piksel]
-tags: [piksel, geomimo, kolaborasi]
+tags: [piksel, kolaborasi]
 image: /img/preview/20260831-geomimo-piksel.webp
 description: Direktorat Pemetaan Tematik BIG dan Pusat Riset Geoinformatika BRIN membahas peluang kolaborasi antara aplikasi Piksel dan GEOMIMO untuk memperkuat pemanfaatan teknologi geospasial dalam mendukung kebijakan pembangunan dan riset nasional.
 featured: true

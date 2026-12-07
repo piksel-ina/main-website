@@ -1,0 +1,44 @@
+piksel:
+  label: Piksel
+workshop:
+  label: Workshop
+pelatihan:
+  label: Training
+  permalink: /training
+sosialisasi:
+  label: Outreach
+  permalink: /outreach
+akademik:
+  label: Academia
+  permalink: /academia
+kolaborasi:
+  label: Collaboration
+  permalink: /collaboration
+magang:
+  label: Internship
+  permalink: /internship
+geospasial:
+  label: Geospatial
+  permalink: /geospatial
+citra:
+  label: Imagery
+  permalink: /imagery
+garis-pantai:
+  label: Coastline
+  permalink: /coastline
+geomad:
+  label: GeoMAD
+ai:
+  label: AI
+bencana:
+  label: Disaster
+  permalink: /disaster
+kekeringan:
+  label: Drought
+  permalink: /drought
+kebakaran:
+  label: Fire
+  permalink: /fire
+longsor:
+  label: Landslide
+  permalink: /landslide

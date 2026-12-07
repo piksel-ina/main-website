@@ -2,7 +2,7 @@
 slug: peluncuran-piksel
 title: "Peluncuran Piksel: Platform Nasional untuk Pengolahan Data Citra Satelit Terpadu"
 authors: [tim_piksel]
-tags: [piksel, launching]
+tags: [piksel]
 image: /img/preview/20260824-hadirin.webp
 description: Platform Piksel telah diluncurkan pada 18 Agustus 2026. Platform ini mendukung pemanfaatan data citra satelit dalam skala besar melalui pengolahan dan analisis data penginderaan jauh terpadu.
 featured: true

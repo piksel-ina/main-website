@@ -2,7 +2,7 @@
 slug: peluncuran-piksel
 title: "Piksel Launch: A National Platform for Integrated Satellite Imagery Processing"
 authors: [tim_piksel]
-tags: [piksel, launch]
+tags: [piksel]
 image: /img/preview/20260824-hadirin.webp
 description: Piksel was launched on August 18, 2026. The platform supports large-scale use of satellite imagery through integrated remote sensing data processing and analysis.
 featured: true

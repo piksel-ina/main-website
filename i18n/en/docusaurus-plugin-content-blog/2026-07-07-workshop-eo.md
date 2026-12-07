@@ -2,7 +2,7 @@
 slug: workshop-observasi-bumi-2026
 title: Technical Earth Observation Workshop at the University of Sydney Using the Piksel Platform
 authors: [tim_piksel]
-tags: [workshop, training]
+tags: [workshop, pelatihan]
 image: /img/preview/20260707-sesi.webp
 description: BIG and Geoscience Australia ran a hands-on Earth Observation workshop at the University of Sydney, training staff to process satellite imagery on the Piksel platform.
 featured: true

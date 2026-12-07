@@ -2,7 +2,7 @@
 slug: workshop-piksel-kementerian-lembaga
 title: "BIG Holds Piksel Workshop for Ministries and Agencies"
 authors: [tim_piksel]
-tags: [piksel, workshop, training]
+tags: [piksel, workshop, pelatihan]
 image: /img/preview/20261124-workshop-piksel-kl.webp
 description: BIG held a workshop on using the Piksel Platform for cloud-based satellite imagery processing, attended by 46 participants from eight ministries and agencies as part of the ILASPP program.
 featured: true
